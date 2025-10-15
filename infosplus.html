@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pierre Yann Lelay | En savoir plus</title>
+    <link rel="stylesheet" href="../node_modules/@fortawesome/fontawesome-free/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="icon" href="./assets/images/logo.png">
+
+</head>
+<body >
+    
+    <section id="sect_1" >
+        <div class="entete" style="background-color: black;">
+            <div class="entete_">
+                <div class="ligne"></div>
+                <p><a href="index.html" >Pierre Yann Lelay</a></p>
+                <div class="ligne"></div>
+            </div>
+            <div class="ligne_h"></div>
+            <ul class="menu">
+                <li>
+                    <a   href="#contact">Me contacter</a>
+                </li>
+                <li><a href="index.html">Acceuil</a></li>
+            </ul>
+        </div>
+        <div class="bg_sect1">
+            <img src="IMAGES/coder.png" alt="background">
+    </div>
+    <div class="info">
+        <p>Yann Lelay PIERRE</p><br>
+        <p>Développeur web et mobile</p>
+    </div>
+    <div class="profil">
+        <img src="IMAGES/moi.png" alt="Ma photo de profil">
+    </div>
+</section>
+<section class="presentation">
+    <!-- <hr> -->
+    <p>Je suis Yann Lelay PIERRE, né le 3 janvier 2004 en Haïti, dans la commune de Carrefour.</p>
+    <p>J'ai passé une bonne partie de mon enfance à Fontamara 27, soit 12 ans. C'est là que j'ai débuté mes études classiques, puis j'ai déménagé à Paloma (Carrefour) où j'ai poursuivi mes études classiques et commencé mes études universitaires à <a href="https://www.ulum.edu.ht">l'Université Lumière (ULUM)</a> pour apprendre le Génie Informatique.</p>
+    <p>Après deux années passées dans cette université (2021-2023), en raison de la détérioration de la situation du pays, une année universitaire s'est écoulée sans résultat.</p>
+    <p>Depuis le 23 juin 2024, j'ai déménagé à Port-au-Prince avant de m'installer à Jacmel, Cyvadier, pour mener une vie plus paisible.</p>
+    <p>En octobre 2024, je suis devenu étudiant à <a href="https://ius.education">l'Institut Universitaire des Sciences (IUS)</a> où je continue mes études pour obtenir une licence en Développement Informatique.</p>
+    <p>Je maîtrise bien les compétences acquises, donc laissez-moi développer vos <b>applications mobiles</b> ainsi que votre <b>site web</b> professionnel.</p>
+</section>
+
+  <!-- Contactez-moi -->
+  <section id="contact">
+    <h2>Me contacter</h2>
+    <section class="contact ">
+        <!-- <div class="ligne" style="margin: 0 auto;"></div> -->
+        <div class="boite_contact">
+            <img src="IMAGES/contact.png" alt="image contact">
+
+            <div>
+                <h1>Contacts Rapides</h1>
+                <div class="infos_c " style="margin-top: 20px;"> <i class="fas fa-envelope"></i>
+                    <!-- Icône de mail --> <span><a href="mailto: pierreyannlelaylegenie@gmail.com">Par
+                            email</a></span>
+                </div>
+                <div class="infos_c"> <i class="fas fa-phone"></i> <!-- Icône de téléphone --> <span><a
+                            href="tel: +50948557364"> + 509
+                            48557364</a></span> </div>
+                <div class="infos_c"> <i class="fab fa-facebook"></i> <!-- Icône de Facebook -->
+                    <span><a href="https://www.facebook.com/profile.php?id=100085474251733">Ing Yann Lelay PIERRE</a></span> </div>
+                <div class="infos_c"> <i class="fab fa-whatsapp"></i> <!-- Icône de WhatsApp --> <span><a href="https://wa.me/48557364?text=Salut%20Yann%20Lelay%20PIERRE%20%20je%20souhaite%20en%20savoir%20plus%20sur%20vos%20services">+509 48557364</a></span> </div>
+            </div>
+        </div>
+        <!-- formulaire -->
+        <form method="post" id="formulaire" action="https://script.google.com/macros/s/AKfycbws4Auj33i8zeIfN_PRmuU3vAReoF_KTbo0xFyWuqUbb0N-pJpbC0TMMmkjTqRq9Kw4QA/exec">
+            <h1 id="gros-titre">Formulaire</h1>
+            <input type="email" name="email" id="email" placeholder="Entrez votre email" required>
+            <br>
+            <span id="e_email"></span>
+            <br>
+            <input type="text" name="sujet" id="sujet" placeholder="Entrez votre sujet" required="required">
+            <br>
+            <span id="e_sujet"></span>
+            <br>
+            <textarea id='message' name="message" cols="30" rows="5" required placeholder="Ecrire votre message ici..."></textarea>
+
+            <br>
+            <span id="e_message"></span>
+            <br>
+            <input type="submit" name="envoyer" value="Envoyer" id="envoyer">
+        </form>
+    </section>
+</section>
+<div class="footer">
+    <p>
+        <main class="flex-shrink-0">
+            <div class="container">
+              <p class="lead">
+              <a href="./index.html" style="color: black; font-weight: bold;"> Yann Lelay PIERRE</a>  &copy;
+              <script>
+                  let dt = new Date;
+                  date1 = dt.getFullYear();
+                  console.log(date1)
+                  // alert(date1)
+                 document.write(date1);
+              </script> 
+              Tous droits réservés !
+            </p>
+            </div>
+          </main>
+    </p>
+</div>
+<script src="JS/contact.js"></script>
+</body>
+</html>
